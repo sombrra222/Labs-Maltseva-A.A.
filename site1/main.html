@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.jpg">
+    <title>Главная — MZLFF</title>
+
+    <style>
+        body {
+            background: rgb(3, 0, 32);
+            margin: 0;
+            padding-top: 100px;
+        }
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgb(3, 0, 32);
+            z-index: 1000;
+        }
+        h1 {
+            color: rgb(255, 218, 249);
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+        nav {
+            text-align: center;
+            padding-bottom: 15px;
+        }
+        a {
+            color: rgb(255, 218, 249);
+            text-decoration: none;
+            font-size: 18px;
+            font-family: Arial, Helvetica, sans-serif;
+            padding-right: 40px;
+        }
+        p {
+            color: rgb(255, 218, 249);
+            font-size: 16px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .banner1 img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .about1 {
+            display: flex;
+            justify-content: center;
+            margin: 30px 0;
+        }
+        .about {
+            width: 300px;
+            padding-right: 70px;
+            box-sizing: border-box;
+        }
+        .albums1 {
+            display: flex;
+            justify-content: center;
+            margin: 0 150px;
+        }
+        .photo1 img, .photo2 img {
+            height: 200px;
+        }
+        .photo1 img {
+            padding-right: 40px;
+        }
+        .photo2 img {
+            padding-left: 40px;
+        }
+        .album {
+            width: 300px;
+        }
+        .end {
+            margin: 30px 150px;
+        }
+        .bilet1 {
+            text-align: center;
+        }
+        .bilet1 button {
+            background: rgb(255, 218, 249);
+            border: none;
+            border-radius: 10px;
+            padding: 10px 25px;
+            cursor: pointer;
+        }
+        .bilet1 button a {
+            color: rgb(3, 0, 32);
+            padding: 0;
+        }
+        footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin: 0 80px;
+        }
+        footer nav {
+            text-align: left;
+            padding: 0;
+        }
+        footer nav a {
+            display: block;
+            padding: 0;
+            margin-bottom: 10px;
+        }
+        footer p {
+            text-align: right;
+            margin: 0;
+        }
+        footer p a {
+            padding: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>MZLFF</h1>
+
+        <nav>
+            <a href="main.html">Главная</a>
+            <a href="albums.html">Альбомы</a>
+            <a href="gallery.html">Галерея</a>
+        </nav>
+    </header>
+
+    <div class="banner1">
+        <img src="banner2.png">
+    </div>
+
+    <section id="info">
+
+        <div class="about1">
+            <div class="about">
+                <p>
+                    MZLFF — творческий псевдоним российского музыканта,
+                    рэп-исполнителя и стримера Ильи Корякова. Он родился
+                    28 апреля 1999 года в Москве. В интернете также известен
+                    под именем Мазелов и другими шуточными псевдонимами.
+                </p>
+            </div>
+
+            <div class="about">
+                <p>
+                    До музыкальной популярности Илья занимался созданием
+                    видеороликов и компьютерными играми. Позже он начал вести
+                    стримы на Twitch, а затем стал участвовать в рэп-баттлах.
+                    Именно благодаря интернет-контенту он постепенно сформировал
+                    большую аудиторию.
+                </p>
+            </div>
+
+            <div class="about">
+                <p>
+                    В музыке MZLFF начал выпускаться ещё в конце 2010-х.
+                    Среди его ранних релизов — альбом «Ничего плохого» (2019)
+                    и «Космоцветок» (2020). Позже вышли альбомы
+                    «к маяку вселенной» (2022) и «светлая сторона» (2024).
+                </p>
+            </div>
+        </div>
+
+        <br>
+
+        <div class="albums1">
+            <div class="photo1">
+                <img src="svetstor.png">
+            </div>
+
+            <div class="album">
+                <p>
+                    Одним из заметных этапов его карьеры стал альбом
+                    «светлая сторона». В его создании участвовали, среди прочих,
+                    Booker, Слава КПСС, CMH, Playingtheangel и другие исполнители.
+                    Релиз получил значительное внимание слушателей и показал,
+                    что MZLFF развивает не только интернет-карьеру, но и
+                    самостоятельный музыкальный проект.
+                </p>
+            </div>
+        </div>
+
+        <br>
+
+        <div class="albums1">
+            <div class="album">
+                <p>
+                    В 2025 году MZLFF выпустил концептуальный альбом
+                    PHANTASMAGORIA. Сам артист описывал его как важную историю
+                    внутри своего творчества. На музыкальных платформах у него
+                    также появились новые релизы в 2026 году, поэтому его
+                    дискография продолжает развиваться.
+                </p>
+            </div>
+
+            <div class="photo2">
+                <img src="phantasmagoria.png">
+            </div>
+        </div>
+
+        <br>
+
+        <p class="end">
+            Его творчество интересно тем, что MZLFF пришёл в музыку
+            из интернет-культуры и стриминга, а затем постепенно превратил
+            это увлечение в полноценную музыкальную карьеру. В его песнях
+            встречаются личные и эмоциональные темы, а некоторые альбомы
+            объединены общей концепцией и историей.
+            <br><br>
+            MZLFF совмещает сразу несколько направлений: музыку, стриминг
+            и работу с интернет-аудиторией. В интервью «Афише Daily» он
+            рассказывал о том, как совмещает карьеру артиста и стримера,
+            а также о создании концептуальной музыки.
+        </p>
+
+        <div class="bilet1">
+            <p>Получить больше информации о концертах</p>
+
+            <button>
+                <a href="https://mzlff.tours/" target="_blank">Здесь</a>
+            </button>
+        </div>
+
+    </section>
+
+    <br>
+
+    <footer>
+        <nav>
+            <a href="main.html">Главная</a>
+            <a href="albums.html">Альбомы</a>
+            <a href="gallery.html">Галерея</a>
+        </nav>
+
+        <p>
+            Концерты:
+            <a href="https://mzlff.tours/" target="_blank">
+                https://mzlff.tours/
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>

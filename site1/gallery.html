@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.jpg">
+    <title>Галерея — MZLFF</title>
+
+    <style>
+        body {
+            background: rgb(3, 0, 32);
+            margin: 0;
+            padding-top: 100px;
+        }
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgb(3, 0, 32);
+            z-index: 1000;
+        }
+        h1, p, a {
+            color: rgb(255, 218, 249);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        h1 {
+            text-align: center;
+        }
+        p {
+            font-size: 16px;
+        }
+        a {
+            font-size: 18px;
+            text-decoration: none;
+            padding-right: 40px;
+        }
+        nav {
+            text-align: center;
+            padding-bottom: 15px;
+        }
+        .gallery {
+            width: 1000px;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .gallery a {
+            padding: 0;
+        }
+        .gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.03);
+        }
+        footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin: 0 80px;
+        }
+        footer nav {
+            text-align: left;
+            padding: 0;
+        }
+        footer nav a {
+            display: block;
+            padding: 0;
+            margin-bottom: 10px;
+        }
+        footer p {
+            text-align: right;
+            margin: 0;
+        }
+        footer p a {
+            padding: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>MZLFF</h1>
+
+        <nav>
+            <a href="main.html">Главная</a>
+            <a href="albums.html">Альбомы</a>
+            <a href="gallery.html">Галерея</a>
+        </nav>
+    </header>
+
+    <div class="gallery">
+
+        <a href="banner2.png" target="_blank">
+            <img src="banner2.png">
+        </a>
+
+        <a href="https://cybersport.metaratings.ru/_images/insecure/w-1360:h-1040/aHR0cHM6Ly9zdG9yYWdlLnlhbmRleGNsb3VkLm5ldC9zMy1rOHMtbWV0YXJhdGluZ3Mtc3RvcmFnZS9pbWFnZXMvYzgvNjYvYzg2NmI2YWUwOGFhZTE3ZTc0YTY2NGRiZGMwZTVjNTEucG5n.webp" target="_blank">
+            <img src="https://cybersport.metaratings.ru/_images/insecure/w-1360:h-1040/aHR0cHM6Ly9zdG9yYWdlLnlhbmRleGNsb3VkLm5ldC9zMy1rOHMtbWV0YXJhdGluZ3Mtc3RvcmFnZS9pbWFnZXMvYzgvNjYvYzg2NmI2YWUwOGFhZTE3ZTc0YTY2NGRiZGMwZTVjNTEucG5n.webp">
+        </a>
+
+        <a href="https://i.pinimg.com/originals/97/dd/e2/97dde2eda45c005af99300ca11c1e35e.jpg" target="_blank">
+            <img src="https://i.pinimg.com/originals/97/dd/e2/97dde2eda45c005af99300ca11c1e35e.jpg">
+        </a>
+
+        <a href="https://www.cosmonavt.su/uploads/artists/1070/d4c948791414bc3c5ba08c0ca2566cde.jpg" target="_blank">
+            <img src="https://www.cosmonavt.su/uploads/artists/1070/d4c948791414bc3c5ba08c0ca2566cde.jpg">
+        </a>
+
+        <a href="https://avatars.mds.yandex.net/i?id=9f40020e9df645462d91a0dc821aed71_sr-4219883-images-thumbs&n=13" target="_blank">
+            <img src="https://avatars.mds.yandex.net/i?id=9f40020e9df645462d91a0dc821aed71_sr-4219883-images-thumbs&n=13">
+        </a>
+
+        <a href="https://i.pinimg.com/736x/01/b9/f4/01b9f42bc8658dab4c8429c69f96bfc3.jpg" target="_blank">
+            <img src="https://i.pinimg.com/736x/01/b9/f4/01b9f42bc8658dab4c8429c69f96bfc3.jpg">
+        </a>
+
+    </div>
+
+    <footer>
+        <nav>
+            <a href="main.html">Главная</a>
+            <a href="albums.html">Альбомы</a>
+            <a href="gallery.html">Галерея</a>
+        </nav>
+
+        <p>
+            Концерты:
+            <a href="https://mzlff.tours/" target="_blank">
+                https://mzlff.tours/
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>
