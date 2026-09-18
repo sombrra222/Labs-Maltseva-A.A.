@@ -1,0 +1,341 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    background: rgb(3, 0, 32);
+    color: rgb(255, 218, 249);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: rgb(255, 218, 249);
+}
+
+p {
+    margin: 0 0 15px;
+    font-size: 16px;
+}
+
+h1,
+h2 {
+    margin-top: 0;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 20px;
+    background: rgb(3, 0, 32);
+    border-bottom: 1px solid rgba(255, 218, 249, 0.25);
+}
+
+.site-header__title {
+    display: block;
+    margin-bottom: 15px;
+    color: rgb(255, 218, 249);
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+}
+
+.site-nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.site-nav__link {
+    color: rgb(255, 218, 249);
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.site-nav__link:hover,
+.site-footer__link:hover {
+    text-decoration: underline;
+}
+
+main {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.banner {
+    margin-bottom: 30px;
+}
+
+.banner img {
+    width: 100%;
+}
+
+.info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.info__item {
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.info__item p {
+    margin: 0;
+}
+
+.featured-albums {
+    display: grid;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.featured-album {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.featured-album--reverse {
+    grid-template-columns: 1fr 250px;
+}
+
+.featured-album__image {
+    width: 250px;
+    border-radius: 8px;
+}
+
+.featured-album__text p {
+    margin: 0;
+}
+
+.about {
+    margin-bottom: 40px;
+}
+
+.about p:last-child {
+    margin-bottom: 0;
+}
+
+.concerts {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.concerts__link {
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 10px;
+    background: rgb(255, 218, 249);
+    color: rgb(3, 0, 32);
+    text-decoration: none;
+}
+
+.concerts__link:hover {
+    opacity: 0.9;
+}
+
+.albums h1,
+.gallery-section h1 {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.albums {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.album {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.album__image {
+    width: 200px;
+    height: 200px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.album__info h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.album__info p {
+    margin: 0;
+}
+
+.gallery-section h1 {
+    margin-bottom: 30px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery__link {
+    display: block;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.gallery__link img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.gallery__link:hover img {
+    transform: scale(1.03);
+}
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 0 auto;
+    padding: 25px 20px;
+    max-width: 1100px;
+    border-top: 1px solid rgba(255, 218, 249, 0.25);
+}
+
+.site-footer__nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.site-footer__link {
+    color: rgb(255, 218, 249);
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.site-footer__concerts {
+    margin: 0;
+    text-align: right;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (max-width: 800px) {
+    .info {
+        grid-template-columns: 1fr;
+    }
+
+    .albums {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-album,
+    .featured-album--reverse {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-album__image {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 20px 15px;
+    }
+
+    .site-header {
+        padding: 15px;
+    }
+
+    .site-header__title {
+        font-size: 28px;
+    }
+
+    .site-nav {
+        gap: 15px 25px;
+    }
+
+    .album {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .album__image {
+        width: 100%;
+        height: auto;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer {
+        flex-direction: column;
+    }
+
+    .site-footer__concerts {
+        text-align: left;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gallery__link img {
+        transition: none;
+    }
+}
